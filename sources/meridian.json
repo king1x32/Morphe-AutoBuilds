@@ -1,0 +1,15 @@
+[
+  {
+    "name": "meridian"
+  },
+  {
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  },
+  {
+    "user": "meridianfresco",
+    "repo": "morphe-meta-patches",
+    "tag": "latest"
+  }
+]
